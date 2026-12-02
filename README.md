@@ -14,6 +14,7 @@ customtkinter para fazer a interface gráfica.
 # Como executar?
 Instale as dependencias:
 - pip install -r e requirements.txt
+
 Execute o programa:
 - python controle_financeiro.py
 
