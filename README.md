@@ -13,9 +13,9 @@ customtkinter para fazer a interface gráfica.
 
 # Como executar?
 Instale as dependencias:
-  pip install -r e requirements.txt
+- pip install -r e requirements.txt
 Execute o programa:
-  python controle_financeiro.py
+- python controle_financeiro.py
 
 ------------------------------------------------------------------------
 
@@ -27,9 +27,9 @@ https://github.com/user-attachments/assets/2c1a7c6f-f242-466b-add8-1a794d04d019
 
 Universidade da Amazônia · Ciência da Computação · Sistemas Multimídia\
 **Alunos:** 
-João Mourão
-Fernando Pereira
-Caio Kaiki Uikawa
+- João Mourão
+- Fernando Pereira
+- Caio Kaiki Uikawa
 
 ------------------------------------------------------------------------
 
