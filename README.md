@@ -26,7 +26,10 @@ https://github.com/user-attachments/assets/2c1a7c6f-f242-466b-add8-1a794d04d019
 **Roteiro e material de produção do pitch audiovisual**
 
 Universidade da Amazônia · Ciência da Computação · Sistemas Multimídia\
-**Alunos:** João Mourão e Fernando Pereira
+**Alunos:** 
+João Mourão
+Fernando Pereira
+Caio Kaiki Uikawa
 
 ------------------------------------------------------------------------
 
